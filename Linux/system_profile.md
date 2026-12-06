@@ -6,7 +6,7 @@
 | CPU Cores | 12 |
 | Total RAM | 7.6Gi |
 | Available RAM | 7.1Gi |
-| Primary Storage | 1TB SSD |
+| Primary Storage | <real size> SSD (WSL virtual disk: 1 TB) |
 | Operating System | Ubuntu 26.04.1 LTS |
 | Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
